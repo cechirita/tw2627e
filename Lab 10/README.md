@@ -1,6 +1,6 @@
 # Lab 10 - ajax
 
-*Use the lecture notes to revisit the main concepts related to XML, JSON, and AJAX from [lecture 10](https://cs.unibuc.ro/~cechirita/tw/c10), and solve the following exercises.*  
+*Use the lecture notes to revisit the main concepts related to XML, JSON, and AJAX from [lecture 10](https://cs.unibuc.ro/~cechirita/twe/c10), and solve the following exercises.*  
 
 ## XML, mon amour
 

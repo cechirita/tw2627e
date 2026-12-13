@@ -1,6 +1,6 @@
 # Lab 7 - DOM
 
-*Use the lecture notes to revise the main DOM and JavaScript concepts from [lecture 7](https://cs.unibuc.ro/~cechirita/tw/c7) and solve the following exercises.*  
+*Use the lecture notes to revise the main DOM and JavaScript concepts from [lecture 7](https://cs.unibuc.ro/~cechirita/twe/c7) and solve the following exercises.*  
 
 ## draw, draw, draw
 

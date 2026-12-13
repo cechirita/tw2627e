@@ -1,6 +1,6 @@
 # Lab 8 - events
 
-*Use the lecture notes to revise the main concepts of handling DOM events with JavaScript from [lecture 8](https://cs.unibuc.ro/~cechirita/tw/c8) and solve the following exercises.*  
+*Use the lecture notes to revise the main concepts of handling DOM events with JavaScript from [lecture 8](https://cs.unibuc.ro/~cechirita/twe/c8) and solve the following exercises.*  
 
 ## practice, practice, practice
 

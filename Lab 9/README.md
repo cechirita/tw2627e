@@ -1,6 +1,6 @@
 # Lab 9 - forms
 
-*Use the lecture notes to revisit the main concepts used in creating forms from [lecture 9](https://cs.unibuc.ro/~cechirita/tw/c9) and solve the following exercises.*  
+*Use the lecture notes to revisit the main concepts used in creating forms from [lecture 9](https://cs.unibuc.ro/~cechirita/twe/c9) and solve the following exercises.*  
 
 ## it's regex time!
 
